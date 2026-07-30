@@ -1,27 +1,27 @@
-# Asad Ahmed Khan — Resume Site
+# Asad Ahmed Khan — Portfolio
 
-Static personal resume / portfolio site (GitHub Pages ready).
+Adobe Campaign Developer & Quality Engineer based in Pune, India.
 
-## Preview locally
+## Live site
 
-Open `index.html` in a browser, or from this folder:
+**https://asadkhan101998.github.io/**
 
-```powershell
-start index.html
-```
+## Links
 
-Or serve with Python:
+- Portfolio: https://asadkhan101998.github.io/
+- LinkedIn: https://www.linkedin.com/in/khan-asad-ahmed/
+- GitHub: https://github.com/asadkhan101998
 
-```powershell
+## Local preview
+
+Open `index.html` in a browser, or run:
+
+```bash
 python -m http.server 5500
 ```
 
-Then visit http://localhost:5500
+Then open http://localhost:5500
 
-## Deploy later
+## Stack
 
-Push this repo to `asadkhan101998.github.io` or enable Pages on a `resume` repo (`main` / root).
-
-## Content sources
-
-Merged from dual-track resumes (QA Automation + Adobe Campaign Developer). Sections marked **TBD** await more details from Asad.
+Static HTML / CSS / JS, hosted on GitHub Pages.
